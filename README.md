@@ -58,19 +58,23 @@ Data flows through a multi-agent pipeline in which collection, parsing, verifica
 | `GET /v1/compare` | Side-by-side product comparison |
 | `GET /v1/export` | Export the current released view |
 
-## Tour (demo data: all institutions, quotes and URLs are fictional)
+## The app (private beta)
 
-Coverage across the platform today:
+The product today, on the authenticated preview deployment:
 
-![Platform coverage](docs/screenshots/coverage.png)
+![Credit Atlas home](docs/screenshots/app-home.png)
 
-What one lender record looks like: geography mapped from published membership text, barriers flagged, and every rate tied to a verified quote.
+Approval Check screens a borrower against published criteria: no SSN, and inputs stay on the page.
 
-![Lender profile](docs/screenshots/lender-profile.png)
+![Approval Check](docs/screenshots/app-approval-check.png)
 
-What a borrower sees: every product bucketed by what the lender actually publishes, with the reasons and the open criteria spelled out.
+Denied Credit walks through what a rejection means and what comes next.
 
-![Eligibility screening](docs/screenshots/match-result.png)
+![Denied credit](docs/screenshots/app-denied-credit.png)
+
+Financial Health models the monthly picture with and without a new loan, on illustrative inputs.
+
+![Financial health](docs/screenshots/app-financial-health.png)
 
 ## Tech stack
 
