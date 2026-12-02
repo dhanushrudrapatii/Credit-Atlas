@@ -60,25 +60,17 @@ Data flows through a multi-agent pipeline in which collection, parsing, verifica
 
 ## Tour (demo data: all institutions, quotes and URLs are fictional)
 
-Directory search across the covered institutions:
+Coverage across the platform today:
 
-![Institution list](docs/screenshots/institutions-list.png)
+![Platform coverage](docs/screenshots/coverage.png)
 
-One institution's full profile: geography derivation, products, eligibility rules and membership barriers, each with its quote and hash:
+What one lender record looks like: geography mapped from published membership text, barriers flagged, and every rate tied to a verified quote.
 
-![Institution detail](docs/screenshots/institution-detail.png)
+![Lender profile](docs/screenshots/lender-profile.png)
 
-Rate evidence: verbatim quotes, parsed values with span offsets, and SHA-256 hashes. Fee schedules carry dollar fees only; an APR inside a fee table is never attributed to a product:
+What a borrower sees: every product bucketed by what the lender actually publishes, with the reasons and the open criteria spelled out.
 
-![Rate evidence](docs/screenshots/rates-evidence.png)
-
-Borrower matching buckets every product by what the lender actually publishes:
-
-![Match summary](docs/screenshots/match-summary.png)
-
-Every result explains itself per rule, and lists exactly which material criteria remain unresolved:
-
-![Match detail](docs/screenshots/match-detail.png)
+![Eligibility screening](docs/screenshots/match-result.png)
 
 ## Tech stack
 
