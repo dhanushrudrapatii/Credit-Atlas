@@ -60,21 +60,7 @@ Data flows through a multi-agent pipeline in which collection, parsing, verifica
 
 ## The app (private beta)
 
-The product today, on the authenticated preview deployment:
-
 ![Credit Atlas home](docs/screenshots/app-home.png)
-
-Approval Check screens a borrower against published criteria: no SSN, and inputs stay on the page.
-
-![Approval Check](docs/screenshots/app-approval-check.png)
-
-Denied Credit walks through what a rejection means and what comes next.
-
-![Denied credit](docs/screenshots/app-denied-credit.png)
-
-Financial Health models the monthly picture with and without a new loan, on illustrative inputs.
-
-![Financial health](docs/screenshots/app-financial-health.png)
 
 ## Tech stack
 
