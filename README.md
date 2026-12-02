@@ -62,6 +62,14 @@ Data flows through a multi-agent pipeline in which collection, parsing, verifica
 
 ![Credit Atlas home](docs/screenshots/app-home.png)
 
+Every record looks like this: product, geography, published rate and rules, each with its source quote.
+
+![Sample record, demo data](docs/screenshots/sample-record.png)
+
+One match call screens the borrower against every product's published criteria and returns per-rule results.
+
+![Eligibility match, demo data](docs/screenshots/api-match.png)
+
 ## Tech stack
 
 Node.js (`node:sqlite`, `node:test`) · SQLite (Postgres-portable schema) · GitHub · Vercel (private, authenticated deployment)
