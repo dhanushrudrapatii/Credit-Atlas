@@ -8,21 +8,21 @@ This repository is a public showcase: architecture, verification design and an A
 
 ---
 
-## At a glance (verified from the current build)
+## At a glance (verified, as of December 4, 2026)
 
 | Metric | Value |
 | --- | --- |
-| Institutions covered | **2,275** (1,901 credit unions, 374 banks) |
-| Loan products | **9,770** |
-| Deposit products | **2,037** |
-| Fee schedules | **82** |
-| Parsed APR values | **5,554** (3,639 exact, 1,915 ranges) across **951** lenders |
-| Institutions with structured eligibility rules | **2,268** |
-| Membership barriers flagged | **716** |
-| Regulator records reconciled | **765** |
+| Institutions covered | **3,126** (2,598 credit unions, 490 banks, 38 fintech lenders) |
+| Strict-usable institutions (verified rates + resolved eligibility + classified barrier) | **315** (293 credit unions, 22 banks) |
+| Credit unions with no membership barrier (B=0, verifier-confirmed) | **1,205** explicit (**1,503** including silence-based confirmations) |
+| Credit unions with membership barriers | **B=1: 992** · **B=2: 227** · **B=3: 10** |
+| Banks | membership barrier **N/A by design** (489 classified) |
+| Fintech lenders | **38**, all B=0 |
+| Field-of-membership resolved | **3,194** of 3,315 ledgered institutions |
+| Membership-barrier classifications confirmed | **3,260** institutions |
+| Institutions with date-trusted published rates | **396** |
 | Duplicate record IDs | **0** (enforced across all record classes) |
 | Source quotes SHA-256 hash-verified | **100%** |
-| Automated regression tests per release | **39** |
 
 **Roadmap (targets, not yet shipped):** 6,000+ institutions, 25,000+ products, 10,000+ parsed APRs, 100,000+ verified data points.
 
