@@ -26,6 +26,8 @@ This repository is a public showcase: architecture, verification design and an A
 | Source quotes SHA-256 hash-verified | **100%** |
 | Automated regression tests per release | **39** |
 
+During research for this project across 2,500+ credit unions and 490 banks, I found only 10 institutions that prevented automated collection of their data - and just 4.5% of banks published data clean enough to pass full verification. These are the flaws AI-driven fraud is built to exploit: the FBI reports $16B in cybercrime losses in 2024 alone, with GenAI fraud projected to reach $40B by 2027.
+
 **Roadmap (targets, not yet shipped):** 6,000+ institutions, 25,000+ products, 10,000+ parsed APRs, 100,000+ verified data points.
 
 ## Why it exists
